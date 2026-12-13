@@ -42,7 +42,7 @@ On my GitHub profile, you can explore a variety of projects I have developed, ea
 
 - **[Commercial Analysis  —  Andes Retail](https://github.com/nany11antunez/andes-retail-commercial-dashboard)**: Interactive Tableau dashboard analysing the commercial performance of a retail company operating in Peru, Chile, and Colombia. The project explores revenue, gross profit, customer segments, product categories, geographic differences across 2024–2025.
 
-- **[SQL Financial & Marketing Performance Analysis — AdventureWorks](https://github.com/nany11antunez/adventureworks-sql-financial-performance)**: End-to-end SQL financial analysis evaluating market profitability and campaign return for a retail business across European markets, Australia, and the US. The project explores revenue, direct product costs, gross margin, marketing spend, and ROI backed by QA validation and a C→F→I executive summary—using PostgreSQL and Excel.
+- **[SQL Financial & Marketing Performance Analysis — AdventureWorks](https://github.com/nany11antunez/adventureworks-sql-financial-performance)**: End-to-end SQL financial analysis evaluating market profitability and campaign return for a retail business across European markets, Australia, and the US. The project explores revenue, direct product costs, gross margin, marketing spend, and ROI backed by QA validation and a C→F→I executive summary using PostgreSQL and Excel.
 
 ## ☕ Would you like to get in touch?
 
